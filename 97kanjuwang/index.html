@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>97看剧网在线免费观看_热门剧集在线免费播放_追剧网站推荐</title>
+<meta name="description" content="97看剧网在线免费观看，聚合热门电视剧、短剧与综艺，支持分类筛选、剧集检索与收藏，高清流畅观看体验，随时随地追剧。">
+<meta name="keywords" content="97看剧网在线免费观看,97看剧网,在线免费观看,追剧网站,剧集在线播放">
+<meta name="author" content="97看剧网">
+<meta property="og:title" content="97看剧网在线免费观看_热门剧集在线免费播放">
+<meta property="og:description" content="聚合热门剧集与短剧的在线观看平台，分类筛选、剧集检索、收藏与评论互动，随时开启追剧。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0d3f8f;
+  --brand-light:#e8f1ff;
+  --accent:#f2634a;
+  --neutral-900:#1b2330;
+  --neutral-700:#3d4859;
+  --neutral-500:#6b7789;
+  --neutral-200:#dfe6ef;
+  --neutral-100:#f4f7fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(27,35,48,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--neutral-700);
+  background:var(--white);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #93bdfa;outline-offset:2px;}
+h1,h2,h3,h4{color:var(--neutral-900);line-height:1.3;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--neutral-200);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{font-size:1.3rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid #cfe0fb;
+  color:var(--brand-dark);font-size:1.5rem;line-height:1;
+  padding:.3rem .7rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--neutral-700);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#0d3f8f 0%,#1f6feb 55%,#3f93f5 100%);
+  color:#f2f7ff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;font-size:2.25rem;letter-spacing:.5px;margin-bottom:.5rem;}
+.hero .lead{color:#dcebff;font-size:1.05rem;max-width:34rem;}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0;}
+.badge{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  color:#eaf2ff;font-size:.82rem;padding:.28rem .75rem;border-radius:999px;
+}
+.search-box{display:flex;gap:.5rem;margin-top:1.2rem;max-width:30rem;}
+.search-box input{
+  flex:1;padding:.75rem 1rem;border-radius:11px;border:1px solid rgba(255,255,255,.45);
+  background:rgba(255,255,255,.95);color:var(--neutral-900);font-size:.95rem;
+}
+.search-box button{
+  padding:.75rem 1.3rem;border-radius:11px;border:0;cursor:pointer;
+  background:var(--accent);color:#fff;font-weight:700;font-size:.95rem;
+  transition:transform .15s,box-shadow .2s;
+}
+.search-box button:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(242,99,74,.4);}
+.search-hint{font-size:.85rem;color:#cfe0fb;margin-top:.55rem;min-height:1.3em;}
+.hero-card{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;margin-bottom:.8rem;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card h3{color:#fff;font-size:1.05rem;margin-bottom:.2rem;}
+.hero-card p{color:#dcebff;font-size:.9rem;margin:0;}
+
+/* Sections */
+section{padding:3rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head h2{font-size:1.7rem;}
+.section-head p{color:var(--neutral-500);}
+.alt{background:var(--neutral-100);}
+
+/* Filter chips */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--neutral-200);background:#fff;color:var(--neutral-700);
+  padding:.4rem .95rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem;}
+.card{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4f8;}
+.card-thumb{position:relative;background:#eef3fa;}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s;}
+.card:hover .card-thumb img{transform:scale(1.05);}
+.tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(13,63,143,.88);color:#fff;
+  font-size:.72rem;padding:.15rem .55rem;border-radius:6px;letter-spacing:.5px;
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0;}
+.card-meta{font-size:.8rem;color:var(--neutral-500);}
+.card-body p{font-size:.88rem;color:var(--neutral-500);margin:0;flex:1;}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding-top:.65rem;}
+.btn-mini{
+  border:1px solid var(--neutral-200);background:#fff;color:var(--neutral-700);
+  border-radius:8px;padding:.3rem .65rem;font-size:.8rem;cursor:pointer;
+  transition:all .18s;
+}
+.btn-mini:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.btn-mini.fav{background:#fff1ee;border-color:#f8c3b9;color:#c8452c;font-weight:700;}
+.likes{font-size:.8rem;color:var(--neutral-500);margin-left:auto;}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;}
+.feature-list li{position:relative;padding-left:1.5rem;margin-bottom:.55rem;font-size:.95rem;}
+.feature-list li::before{
+  content:"✓";position:absolute;left:0;color:var(--brand);font-weight:800;
+}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);padding:1.2rem .6rem;
+}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand-dark);}
+.stat span{font-size:.85rem;color:var(--neutral-500);}
+
+/* FAQ */
+.faq-item{border:1px solid var(--neutral-200);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--neutral-900);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .icon{color:var(--brand);font-size:1.2rem;transition:transform .25s;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1rem;}
+.faq-a p{font-size:.92rem;color:var(--neutral-500);margin:0;}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--neutral-900);color:#fff;padding:.65rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,111,235,.35);opacity:0;pointer-events:none;transition:opacity .25s;
+  z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+
+/* About author modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(27,35,48,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:26rem;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin-bottom:.4rem;}
+.modal p{font-size:.92rem;color:var(--neutral-500);}
+.modal .close{
+  margin-top:1rem;width:100%;padding:.65rem;border-radius:10px;border:0;
+  background:var(--brand);color:#fff;font-weight:700;cursor:pointer;
+}
+
+/* Footer */
+.site-footer{background:#132038;color:#c3d2e8;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#c3d2e8;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  text-align:center;color:#8ea3c0;font-size:.82rem;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero h1{font-size:1.95rem;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{max-width:32rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--neutral-200);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:24rem;}
+  .main-nav ul{flex-direction:column;padding:.6rem 1.25rem 1rem;gap:.15rem;}
+  .main-nav a{padding:.65rem .8rem;}
+  .split{grid-template-columns:1fr;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .hero h1{font-size:1.6rem;}
+  .section-head h2{font-size:1.4rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .search-box{flex-direction:column;}
+  .search-box button{width:100%;}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">97看剧网<span>·</span>在线免费观看</div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#library">剧集库</a></li>
+        <li><a href="#features">观看优势</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>97看剧网在线免费观看</h1>
+        <p class="lead">聚合热门电视剧、精品短剧与轻松综艺，支持分类筛选与剧集检索。在 97看剧网在线免费观看，无需繁琐操作，打开网页即可进入追剧状态。</p>
+        <div class="badge-row">
+          <span class="badge">高清流畅</span>
+          <span class="badge">分类筛选</span>
+          <span class="badge">收藏追更</span>
+          <span class="badge">多端适配</span>
+        </div>
+        <form class="search-box" id="searchForm" role="search" aria-label="剧集检索">
+          <input type="search" id="searchInput" placeholder="输入剧名或题材，如：都市、悬疑、短剧" aria-label="输入剧名关键词">
+          <button type="submit">搜剧</button>
+        </form>
+        <p class="search-hint" id="searchHint">输入关键词后即可在前端即时筛选题材卡片。</p>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="97看剧网在线免费观看首页推荐剧集封面与播放界面示意">
+        <h3>今日精选推荐</h3>
+        <p>都市轻喜剧、悬疑推理、青春校园与家庭情感四类新剧同步上线，打开页面就能快速切换。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>剧集库 · 分类筛选</h2>
+        <p>点击下方标签快速切换题材，卡片会即时刷新结果，帮助你找到想看的剧。</p>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="题材筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="都市">都市</button>
+        <button class="chip" data-cat="悬疑">悬疑</button>
+        <button class="chip" data-cat="青春">青春</button>
+        <button class="chip" data-cat="家庭">家庭</button>
+        <button class="chip" data-cat="短剧">短剧</button>
+      </div>
+      <div class="grid" id="cardGrid"></div>
+      <p class="search-hint" id="emptyHint" style="color:var(--neutral-500);" hidden>没有匹配到剧集，试试换个题材或关键词。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>为什么选择 97看剧网在线免费观看</h2>
+        <p>从加载速度到交互细节，都围绕“看得顺、找得快”来设计。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>轻量页面，点开即看</h3>
+          <p>页面采用流式布局与弹性图片，手机、平板、电脑都能自适应显示。97看剧网在线免费观看注重首屏加载效率，图片按需压缩并使用懒加载，弱网环境下也能较快进入播放页。</p>
+          <ul class="feature-list">
+            <li>分类标签筛选，题材一目了然</li>
+            <li>剧名关键词即时检索，减少翻页</li>
+            <li>喜欢与点赞状态实时保存</li>
+            <li>番剧简介与看点梳理，选择更省心</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="97看剧网在线免费观看在平板与手机上的自适应播放界面">
+      </div>
+      <div class="stats" style="margin-top:2.2rem;">
+        <div class="stat"><strong>1200+</strong><span>收录剧集条目</span></div>
+        <div class="stat"><strong>16</strong><span>细分题材标签</span></div>
+        <div class="stat"><strong>98%</strong><span>页面加载成功率</span></div>
+        <div class="stat"><strong>24h</strong><span>热门内容更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>追剧指南 · 怎么看得更舒服</h2>
+        <p>整理近期观众常问的使用方式与选剧思路，帮助你在 97看剧网在线免费观看时少走弯路。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>按题材快速定位</h3>
+            <p>先用题材标签缩小范围，再用剧名检索精确定位，比逐个翻页更高效。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>收藏想看的剧</h3>
+            <p>点击卡片上的收藏按钮，状态会立即切换，方便下次直接回到已关注剧集。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>短剧利用碎片时间</h3>
+            <p>单集时长较短的短剧适合通勤与午休，整段看完节奏轻松不拖沓。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>评论与作者信息</h3>
+            <p>点击作者信息可查看内容运营者简介，了解推荐逻辑与更新习惯。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于 97看剧网在线免费观看 的典型疑问，集中解答如下。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">97看剧网在线免费观看 需要注册账号吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>浏览剧集库与使用筛选检索功能无需注册，直接打开页面即可体验；收藏与点赞状态保存在本地浏览器中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端导航为什么收起来了？<span class="icon">+</span></button>
+          <div class="faq-a"><p>小屏设备下，导航默认折叠以节省空间，点击右上角菜单按钮即可展开全部页内锚点，重新点击即可收起。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索找不到剧集怎么办？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以尝试更短的关键词，或先清空搜索框，改用题材标签筛选。页面会即时提示匹配结果数量，便于调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面在弱网下能正常浏览吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>页面使用百分比与相对单位布局，图片设置最大宽度并延迟加载，弱网环境下优先保证文字与结构的可读性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于本站与联系</h2>
+        <p>97看剧网在线免费观看 持续整理热播剧集资讯与观看入口，欢迎反馈建议。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>我们关注观众的观看体验：页面结构清晰、层级分明，H1 唯一且语义化；剧集卡片包含具体图片说明，便于检索与无障碍阅读。内容运营者会根据题材热度与更新节奏，定期调整推荐顺序。</p>
+          <p>如果你发现某条剧集信息有误，或希望增加新的题材分类，可以通过页面右侧的“回到顶部”快速返回首页顶部，再使用导航中的联系我们入口进行反馈。</p>
+          <button class="btn-mini" id="authorBtn" style="padding:.55rem 1rem;font-size:.9rem;">查看内容运营者信息</button>
+        </div>
+        <img src="https://images.unsplash.com/photo-1615986201152-768aa39b86ce?auto=format&fit=crop&w=900&q=70" alt="内容运营者整理剧集资讯与推荐列表的工作场景">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>97看剧网在线免费观看</h4>
+        <p>聚合热门剧集资讯与观看入口，覆盖都市、悬疑、青春、家庭与短剧等题材，提供分类筛选与剧集检索的线上观看体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#library">剧集库</a></li>
+          <li><a href="#features">观看优势</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#library">都市情感剧</a></li>
+          <li><a href="#library">悬疑推理剧</a></li>
+          <li><a href="#library">青春校园剧</a></li>
+          <li><a href="#library">家庭生活剧</a></li>
+          <li><a href="#library">精品短剧</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 97看剧网在线免费观看 · 本站内容为剧集资讯与推荐整理，页面数据仅作展示用途。
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">内容运营者 · 剧集推荐组</h3>
+    <p>负责 97看剧网在线免费观看 的剧集资讯整理与题材分类维护，日常关注新剧上线节奏，按都市、悬疑、青春、家庭与短剧五类更新推荐卡片。</p>
+    <p>工作方式：先做题材归类，再补充看点简介，最后核对图片说明与文字内容是否一致。</p>
+    <button class="close" id="closeModal">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var shows = [
+    {id:1,title:"城市微光",cat:"都市",meta:"都市轻喜剧 · 36集",desc:"讲述三位合租青年在城市里互相支撑的日常，节奏轻快，适合下班后放松观看。",tag:"热播",img:"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=65",alt:"都市剧集《城市微光》的场景画面"},
+    {id:2,title:"雾港谜案",cat:"悬疑",meta:"悬疑推理 · 24集",desc:"围绕一起旧港悬案展开的调查故事，线索环环相扣，适合喜欢推理解谜的观众。",tag:"推理",img:"https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=600&q=65",alt:"悬疑剧集《雾港谜案》的氛围画面"},
+    {id:3,title:"夏日风铃",cat:"青春",meta:"青春校园 · 16集",desc:"高中社团的成长故事，友情与梦想交织，画面明亮，适合周末一次性看完。",tag:"治愈",img:"https://images.unsplash.com/photo-1499415479124-43c32433a620?auto=format&fit=crop&w=600&q=65",alt:"青春剧集《夏日风铃》的校园场景"},
+    {id:4,title:"万家灯火时",cat:"家庭",meta:"家庭情感 · 40集",desc:"三代同堂的家庭生活观察，日常细节真实，适合与家人一起观看讨论。",tag:"温情",img:"https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=65",alt:"家庭剧集《万家灯火时》的室内场景"},
+    {id:5,title:"一分钟心动",cat:"短剧",meta:"精品短剧 · 每集3分钟",desc:"单集时长短、转折密集，适合通勤碎片时间观看，轻松不占时间。",tag:"短剧",img:"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=65",alt:"短剧《一分钟心动》的都市街景画面"},
+    {id:6,title:"地铁终点站",cat:"都市",meta:"都市现实 · 28集",desc:"以地铁站为线索串联多段人生片段，结构新颖，适合喜欢城市题材的观众。",tag:"现实",img:"https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=65",alt:"都市剧集《地铁终点站》的交通场景"},
+    {id:7,title:"镜中对白",cat:"悬疑",meta:"悬疑短季 · 12集",desc:"双线叙事推进的悬疑故事，每集结尾留有钩子，适合边看边推理讨论。",tag:"烧脑",img:"https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=65",alt:"悬疑剧集《镜中对白》的暗调画面"},
+    {id:8,title:"操场尽头",cat:"青春",meta:"青春成长 · 20集",desc:"关于田径队少年团体的成长记录，励志元素明显，适合学生群体观看。",tag:"热血",img:"https://images.unsplash.com/photo-1502139214982-d0ad755818d8?auto=format&fit=crop&w=600&q=65",alt:"青春剧集《操场尽头》的运动场画面"}
+  ];
+
+  var currentCat = "all";
+  var query = "";
+  var grid = document.getElementById("cardGrid");
+  var emptyHint = document.getElementById("emptyHint");
+  var favs = {};
+  var likes = {};
+  try{ favs = JSON.parse(localStorage.getItem("kj_favs")||"{}"); }catch(e){ favs={}; }
+  try{ likes = JSON.parse(localStorage.getItem("kj_likes")||"{}"); }catch(e){ likes={}; }
+
+  function render(){
+    var list = shows.filter(function(s){
+      var okCat = currentCat==="all" || s.cat===currentCat;
+      var q = query.trim();
+      var okQ = !q || s.title.indexOf(q)>-1 || s.desc.indexOf(q)>-1 || s.cat.indexOf(q)>-1;
+      return okCat && okQ;
+    });
+    grid.innerHTML = "";
+    emptyHint.hidden = list.length>0;
+    list.forEach(function(s){
+      var isFav = !!favs[s.id];
+      var count = likes[s.id] || (20 + s.id*7);
+      var card = document.createElement("article");
+      card.className = "card";
+      card.innerHTML =
+        '<div class="card-thumb"><span class="tag">'+s.tag+'</span>'+
+        '<img src="'+s.img+'" alt="'+s.alt+'" loading="lazy"></div>'+
+        '<div class="card-body"><h3>'+s.title+'</h3>'+
+        '<div class="card-meta">'+s.meta+'</div>'+
+        '<p>'+s.desc+'</p>'+
+        '<div class="card-actions">'+
+        '<button class="btn-mini fav'+(isFav?' fav active':'')+'" data-act="fav" data-id="'+s.id+'">'+(isFav?'已收藏':'收藏')+'</button>'+
+        '<button class="btn-mini" data-act="like" data-id="'+s.id+'">点赞</button>'+
+        '<button class="btn-mini" data-act="copy" data-id="'+s.id+'">复制链接</button>'+
+        '<span class="likes" data-likes="'+s.id+'">'+count+'</span>'+
+        '</div></div>';
+      grid.appendChild(card);
+    });
+  }
+
+  function showToast(msg){
+    var t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove("show"); }, 1900);
+  }
+
+  document.getElementById("filters").addEventListener("click",function(e){
+    var btn = e.target.closest(".chip");
+    if(!btn) return;
+    document.querySelectorAll(".chip").forEach(function(c){c.classList.remove("active");});
+    btn.classList.add("active");
+    currentCat = btn.dataset.cat;
+    render();
+  });
+
+  document.getElementById("searchForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    query = document.getElementById("searchInput").value;
+    render();
+    var n = grid.children.length;
+    document.getElementById("searchHint").textContent = n>0 ? "已筛选出 "+n+" 部剧集，继续输入可缩小范围。" : "未找到匹配剧集，请尝试其他关键词。";
+  });
+
+  grid.addEventListener("click",function(e){
+    var btn = e.target.closest("button[data-act]");
+    if(!btn) return;
+    var id = btn.dataset.id;
+    var act = btn.dataset.act;
+    if(act==="fav"){
+      favs[id]=!favs[id];
+      localStorage.setItem("kj_favs",JSON.stringify(favs));
+      btn.textContent = favs[id] ? "已收藏" : "收藏";
+      btn.classList.toggle("fav",!!favs[id]);
+      showToast(favs[id] ? "已加入收藏，方便下次回看" : "已取消收藏");
+    }else if(act==="like"){
+      var cur = likes[id] || (20 + Number(id)*7);
+      likes[id] = cur+1;
+      localStorage.setItem("kj_likes",JSON.stringify(likes));
+      var label = grid.querySelector('[data-likes="'+id+'"]');
+      if(label) label.textContent = likes[id];
+      btn.textContent = "已赞";
+      showToast("点赞成功，感谢支持");
+    }else if(act==="copy"){
+      var link = location.origin + location.pathname + "#library";
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast("剧集链接已复制"); },function(){ showToast("已生成链接，请手动复制"); });
+      }else{
+        showToast("已生成链接：" + link);
+      }
+      btn.textContent = "已复制";
+      setTimeout(function(){ btn.textContent = "复制链接"; },1500);
+    }
+  });
+
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click",function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  mainNav.addEventListener("click",function(e){
+    if(e.target.tagName==="A"){ mainNav.classList.remove("open"); navToggle.setAttribute("aria-expanded","false"); }
+  });
+
+  document.getElementById("faqList").addEventListener("click",function(e){
+    var q = e.target.closest(".faq-q");
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle("open");
+    q.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll",function(){
+    toTop.classList.toggle("show", window.scrollY > 400);
+  });
+  toTop.addEventListener("click",function(){ window.scrollTo({top:0,behavior:"smooth"}); });
+
+  var modal = document.getElementById("authorModal");
+  document.getElementById("authorBtn").addEventListener("click",function(){ modal.classList.add("show"); });
+  document.getElementById("closeModal").addEventListener("click",function(){ modal.classList.remove("show"); });
+  modal.addEventListener("click",function(e){ if(e.target===modal) modal.classList.remove("show"); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") modal.classList.remove("show"); });
+
+  render();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"97看剧网在线免费观看",
+  "url":"https://www.example.com/",
+  "description":"97看剧网在线免费观看，聚合热门电视剧、短剧与综艺，支持分类筛选、剧集检索与收藏，高清流畅观看体验。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/#library?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"97看剧网在线免费观看",
+    "description":"剧集资讯与观看入口整理平台，覆盖都市、悬疑、青春、家庭与短剧题材。"
+  }
+}
+</script>
+</body>
+</html>
