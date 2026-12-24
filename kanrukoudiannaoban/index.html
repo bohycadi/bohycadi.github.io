@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>看入口电脑版_看入口电脑版下载安装_看入口电脑版官方在线入口</title>
+<meta name="description" content="看入口电脑版官方网站，提供看入口电脑版下载安装包、电脑端在线入口、功能解析与使用指南，支持多系统适配，安全稳定，随时获取官方最新版本。">
+<meta name="keywords" content="看入口电脑版,看入口电脑版下载,看入口电脑版入口">
+<meta name="author" content="看入口">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.kanrukou.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="看入口电脑版_看入口电脑版下载安装_看入口电脑版官方在线入口">
+<meta property="og:description" content="看入口电脑版官方站点，集中呈现在线入口、桌面客户端下载、功能亮点与常见问题解答。">
+<meta property="og:url" content="https://www.kanrukou.example/">
+<meta name="theme-color" content="#0f3d5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1a6f8f;
+  --accent:#d9734a;
+  --accent-soft:#f6e3d8;
+  --ink:#1b2530;
+  --ink-2:#4a5763;
+  --line:#dde5ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,61,92,.10);
+  --maxw:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.02em}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);color:var(--brand);
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
+.nav a{color:var(--ink-2);font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav a:hover{color:var(--brand);border-color:var(--brand-2);text-decoration:none}
+.nav a.active{color:var(--brand);border-color:var(--accent)}
+.nav .btn-mini{
+  background:var(--accent);color:#fff;padding:.45rem 1rem;border-radius:999px;font-weight:600;
+  border-bottom:none;
+}
+.nav .btn-mini:hover{background:#c25f38;color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0b2f47 0%,#12506f 55%,#1a6f8f 100%);
+  color:#eaf4f9;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(3rem,7vw,5.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(60% 70% at 50% 100%,rgba(217,115,74,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:#ffd9c5;border:1px solid rgba(255,217,197,.45);padding:.24rem .7rem;border-radius:999px;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;font-weight:800}
+.hero p{color:#cfe3ee;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s,color .2s;
+  font-size:.95rem;font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(217,115,74,.35)}
+.btn-primary:hover{background:#c25f38;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf4f9;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(4,20,32,.5);
+  border:1px solid rgba(255,255,255,.18);background:#0a2436;
+}
+.hero-visual img{aspect-ratio:16/10;object-fit:cover}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;position:relative;z-index:1}
+.stat{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:1rem 1.1rem;
+}
+.stat b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:#fff;letter-spacing:.01em}
+.stat span{font-size:.82rem;color:#b8d3e1}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.95rem);margin:.3rem 0 .6rem;color:var(--brand);line-height:1.35}
+.section-head p{margin:0;color:var(--ink-2)}
+.kicker{font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(15,61,92,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2e0}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.icon-badge{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  padding:.45rem .9rem;border:1px solid var(--line);border-radius:999px;font-family:inherit;font-size:.9rem;
+  min-width:11rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.version-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.version-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.version-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.version-card h3{margin:0;font-size:1.05rem;color:var(--brand)}
+.version-card .meta{font-size:.82rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{background:var(--accent-soft);color:#8a4223;padding:.1rem .55rem;border-radius:999px;font-size:.76rem}
+.version-card p{margin:.2rem 0 0;font-size:.93rem;color:var(--ink-2)}
+.vc-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--brand);border-radius:999px;
+  padding:.34rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);background:#eef6fa}
+.mini-btn.liked{background:var(--accent);color:#fff;border-color:var(--accent)}
+.mini-btn.saved{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* guide */
+.guide-layout{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center}
+.guide-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.guide-figure img{aspect-ratio:4/3;object-fit:cover}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{
+  counter-increment:s;position:relative;padding:0 0 1.1rem 3rem;color:var(--ink-2);
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:0;top:.1rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.steps li b{display:block;color:var(--ink)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:600;
+  color:var(--brand);cursor:pointer;text-align:left;
+}
+.faq-q .plus{flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:1rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:18rem;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#0f3d5c,#1a6f8f);
+  border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);color:#eaf4f9;
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:.2rem 0 .6rem;color:#fff;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-band p{margin:0;color:#cfe3ee}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* footer */
+.site-footer{background:#0b2b3f;color:#a9c4d4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#eaf4f9;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#a9c4d4;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#102b3d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(15,61,92,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .guide-layout{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem 1.2rem 1rem;
+    box-shadow:0 14px 30px rgba(15,61,92,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem 0;border-bottom:1px solid var(--line);font-size:1rem}
+  .nav .btn-mini{text-align:center;margin-top:.8rem;border-bottom:none}
+  .version-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"看入口",
+  "alternateName":"看入口电脑版",
+  "url":"https://www.kanrukou.example/",
+  "description":"看入口电脑版官方网站，提供电脑端下载安装、在线入口与使用指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"看入口",
+    "url":"https://www.kanrukou.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.kanrukou.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="看入口电脑版 首页">
+      <span class="mark" aria-hidden="true">看</span>
+      <span>看入口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#features">核心能力</a>
+      <a href="#download">电脑版下载</a>
+      <a href="#guide">安装指南</a>
+      <a href="#faq">常见问题</a>
+      <a class="btn-mini" href="#download">立即获取</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">看入口电脑版 · 官方入口</span>
+          <h1 id="heroTitle">看入口电脑版，一站访问官网入口与桌面端下载</h1>
+          <p>看入口电脑版专为桌面场景打造，覆盖 Windows 与 macOS 双平台。打开浏览器即可访问在线入口，也可下载安装本地客户端，获得更稳定的连接与更完整的操作体验。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download">查看电脑版下载</a>
+            <a class="btn btn-ghost" href="#guide">安装使用指南</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>双平台</b><span>Windows / macOS 桌面端</span></div>
+            <div class="stat"><b>3 步</b><span>下载、安装、进入入口</span></div>
+            <div class="stat"><b>实时</b><span>版本与入口状态同步</span></div>
+            <div class="stat"><b>7×24</b><span>在线入口持续可用</span></div>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=70" alt="看入口电脑版在桌面浏览器与笔记本电脑上的主界面展示" loading="lazy" width="1200" height="750">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心能力 -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Core Features</span>
+        <h2 id="featuresTitle">看入口电脑版的核心能力</h2>
+        <p>我们围绕桌面端使用习惯重构了访问路径。看入口电脑版不是简单把移动页面放大，而是针对键鼠操作、多标签浏览与大屏信息密度做了专门优化，让每次进入入口都清晰、快速、可预期。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">01</div>
+          <h3>一键直达在线入口</h3>
+          <p>无需逐层查找，电脑版首页聚合常用入口，点击即可进入对应页面。入口状态实时提示，避免反复刷新确认可用性。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">02</div>
+          <h3>桌面客户端高速稳定</h3>
+          <p>看入口电脑版客户端采用轻量化内核，常驻占用低，支持断线重连与自动更新，长时间使用依旧保持流畅。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">03</div>
+          <h3>大屏布局更清晰</h3>
+          <p>宽屏环境下多栏排布，信息层级分明。字体、间距与对比度经过重新校准，长时间阅读不易疲劳。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">04</div>
+          <h3>多账号与快捷切换</h3>
+          <p>支持在同一台电脑上保存多个登录状态，切换过程不打断当前任务，适合多人共用设备或需要多身份协作的场景。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">05</div>
+          <h3>安全校验与本地缓存</h3>
+          <p>每次下载均校验文件完整性并展示版本号与更新时间，本地缓存策略减少重复加载，弱网环境下也能顺畅打开入口。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">06</div>
+          <h3>快捷键与情景模式</h3>
+          <p>常用操作均可通过快捷键触发，支持专注模式隐藏干扰元素。桌面端独有的窗口置顶功能，让入口始终触手可及。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下载列表 -->
+  <section id="download" aria-labelledby="downloadTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Download</span>
+        <h2 id="downloadTitle">看入口电脑版下载与版本列表</h2>
+        <p>下表列出当前可用的看入口电脑版安装包与在线入口。你可以按平台、类型筛选，或直接搜索版本名称。每条记录都会显示适配系统、包体大小与更新时间，下载前请确认与你的设备匹配。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="版本筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="win">Windows</button>
+        <button class="chip" data-filter="mac">macOS</button>
+        <button class="chip" data-filter="web">在线入口</button>
+        <label class="search-box">
+          <span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索版本</span>
+          <input type="search" id="searchInput" placeholder="搜索版本，如 3.0" aria-label="搜索看入口电脑版版本">
+        </label>
+      </div>
+
+      <div class="version-grid" id="versionGrid">
+        <article class="version-card" data-cat="win" data-name="windows 客户端 3.2.1">
+          <h3>Windows 客户端 3.2.1</h3>
+          <div class="meta"><span class="tag">Windows 10/11 64位</span><span>安装包 86.4 MB</span><span>更新于 2026-12-18</span></div>
+          <p>适用于主流 Windows 桌面环境，安装后自动创建桌面快捷方式，支持开机自启与托盘常驻。</p>
+          <div class="vc-actions">
+            <button class="mini-btn like-btn" data-count="248">有用 248</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.kanrukou.example/download/windows">复制链接</button>
+          </div>
+        </article>
+
+        <article class="version-card" data-cat="mac" data-name="macos 客户端 3.2.0">
+          <h3>macOS 客户端 3.2.0</h3>
+          <div class="meta"><span class="tag">macOS 12 及以上</span><span>安装包 78.9 MB</span><span>更新于 2026-12-15</span></div>
+          <p>原生适配 Apple Silicon 与 Intel 双架构，界面遵循系统设计规范，支持深色模式与菜单栏入口。</p>
+          <div class="vc-actions">
+            <button class="mini-btn like-btn" data-count="163">有用 163</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.kanrukou.example/download/macos">复制链接</button>
+          </div>
+        </article>
+
+        <article class="version-card" data-cat="web" data-name="网页版在线入口 极速版">
+          <h3>网页版在线入口 极速版</h3>
+          <div class="meta"><span class="tag">全平台浏览器可用</span><span>免安装</span><span>更新于 2026-12-22</span></div>
+          <p>无需下载安装，打开浏览器输入网址即可进入。适合临时使用、公共电脑或不便安装软件的办公环境。</p>
+          <div class="vc-actions">
+            <button class="mini-btn like-btn" data-count="312">有用 312</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.kanrukou.example/web">复制链接</button>
+          </div>
+        </article>
+
+        <article class="version-card" data-cat="win" data-name="windows 便携版 3.1.9">
+          <h3>Windows 便携版 3.1.9</h3>
+          <div class="meta"><span class="tag">免安装绿色版</span><span>压缩包 74.2 MB</span><span>更新于 2026-11-30</span></div>
+          <p>解压即用，不写入注册表，适合随身携带或多设备轮换使用。版本号与正式版保持同步更新。</p>
+          <div class="vc-actions">
+            <button class="mini-btn like-btn" data-count="97">有用 97</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.kanrukou.example/download/windows-portable">复制链接</button>
+          </div>
+        </article>
+
+        <article class="version-card" data-cat="web" data-name="快速直达入口 精简版">
+          <h3>快速直达入口 精简版</h3>
+          <div class="meta"><span class="tag">低带宽优化</span><span>免安装</span><span>更新于 2026-12-10</span></div>
+          <p>面向弱网与老旧设备，精简脚本与资源体积，在低配电脑上同样可以获得可用的看入口电脑版体验。</p>
+          <div class="vc-actions">
+            <button class="mini-btn like-btn" data-count="141">有用 141</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.kanrukou.example/web-lite">复制链接</button>
+          </div>
+        </article>
+
+        <article class="version-card" data-cat="mac" data-name="macos 测试版 3.3.0">
+          <h3>macOS 测试版 3.3.0</h3>
+          <div class="meta"><span class="tag">尝鲜通道</span><span>安装包 80.1 MB</span><span>更新于 2026-12-20</span></div>
+          <p>提前体验新版界面与性能改进，可能存在尚未稳定的功能。不建议在重要工作环境中长期使用。</p>
+          <div class="vc-actions">
+            <button class="mini-btn like-btn" data-count="58">有用 58</button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.kanrukou.example/download/macos-beta">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安装指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Getting Started</span>
+        <h2 id="guideTitle">三步完成看入口电脑版安装</h2>
+        <p>看入口电脑版的安装流程尽量保持简单，同时保留必要的校验步骤。下面按顺序说明，帮助你一次完成配置并顺利进入入口。</p>
+      </div>
+      <div class="guide-layout">
+        <figure class="guide-figure">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=70" alt="在电脑上通过浏览器下载并安装看入口电脑版的桌面工作场景" loading="lazy" width="1000" height="750">
+        </figure>
+        <ol class="steps">
+          <li><b>选择匹配的版本</b>确认你的操作系统与位数，从版本列表中挑选对应的看入口电脑版安装包。Windows 用户建议使用 64 位安装包，macOS 用户注意区分 Apple Silicon 与 Intel 架构。</li>
+          <li><b>下载并校验文件</b>下载完成后核对文件名与文件大小是否与页面一致。若遇到下载中断，可点击复制链接后更换网络重新尝试，避免使用来源不明的安装文件。</li>
+          <li><b>运行安装并登录</b>双击安装程序按提示完成安装，首次启动后进入登录页。登录成功即自动打开主入口页面，也可按个人习惯将常用入口加入快捷区。</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于看入口电脑版的常见问题</h2>
+        <p>以下整理了用户在使用看入口电脑版时最常提出的疑问，点击任意问题即可展开查看详细说明。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">看入口电脑版必须下载客户端吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不必。看入口电脑版同时提供网页在线入口与桌面客户端两种方式。只在浏览器中使用网页版即可完成基本操作；若需要更稳定的连接与更少的重复加载，则建议安装客户端。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装后提示版本过旧怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>请回到本页下载列表，选择最新日期的版本重新安装。看入口电脑版客户端会在启动时检查更新，但部分旧版本可能已停止自动升级通道，手动覆盖安装可解决多数问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">Windows 与 macOS 的数据能互通吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。使用同一账号登录时，看入口电脑版的收藏入口与常用设置会在设备间同步，切换电脑后无需重复配置。同步过程通常在登录后数秒内完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网页版和客户端有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>网页版胜在免安装、随时可用；客户端则在窗口置顶、断线重连、快捷键响应和本地缓存方面更有优势。日常固定使用同一台电脑时，客户端体验通常更完整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到入口打不开如何排查？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>首先确认页面显示的入口状态是否为可用，其次检查本机网络与浏览器扩展是否拦截请求。仍无法访问时，可尝试切换网页版极速入口，或重启客户端后再次进入。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">现在就开始使用看入口电脑版</h2>
+          <p>选择一个与你设备匹配的版本，几分钟内即可完成配置，进入清晰、稳定的桌面端入口体验。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#download">前往下载列表</a>
+          <a class="btn btn-ghost" href="#faq">查看问题解答</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footerTitle">
+  <div class="container">
+    <h2 id="footerTitle" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">页脚信息</h2>
+    <div class="footer-grid">
+      <div>
+        <h3>看入口电脑版</h3>
+        <p style="margin:0;font-size:.9rem">看入口电脑版官方网站，提供桌面端下载、在线入口与使用指南，帮助你在电脑上更高效地抵达目标页面。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#download">电脑版下载</a></li>
+          <li><a href="#guide">安装指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>版本入口</h3>
+        <ul>
+          <li><a href="#download">Windows 客户端</a></li>
+          <li><a href="#download">macOS 客户端</a></li>
+          <li><a href="#download">网页在线入口</a></li>
+          <li><a href="#download">便携绿色版</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">安装问题</a></li>
+          <li><a href="#faq">版本更新</a></li>
+          <li><a href="#faq">访问排查</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 看入口电脑版 · 保留所有权利</span>
+      <span>更新日期：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 版本筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.version-card');
+  var searchInput = document.getElementById('searchInput');
+  var grid = document.getElementById('versionGrid');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var nameOk = !kw || card.dataset.name.toLowerCase().indexOf(kw) !== -1;
+      var show = catOk && nameOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var tip = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!tip){
+        tip = document.createElement('div');
+        tip.id = 'emptyTip';
+        tip.className = 'empty-tip';
+        tip.textContent = '没有找到匹配的看入口电脑版版本，请更换关键词或筛选条件。';
+        grid.appendChild(tip);
+      }
+    } else if(tip){
+      tip.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10);
+      if(liked){
+        btn.dataset.count = base + 1;
+        btn.textContent = '有用 ' + (base + 1);
+        showToast('已标记为有用，感谢反馈');
+      } else {
+        btn.dataset.count = base;
+        btn.textContent = '有用 ' + base;
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.dataset.link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          btn.textContent = '已复制';
+          showToast('下载链接已复制到剪贴板');
+          setTimeout(function(){ btn.textContent = '复制链接'; }, 1600);
+        }).catch(function(){
+          showToast('复制失败，请手动复制：' + link);
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制：' + link);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
