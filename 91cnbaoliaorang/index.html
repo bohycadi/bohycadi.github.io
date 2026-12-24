@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91cn爆料_爆料热线与深度追踪_91cn爆料观察</title>
+<meta name="description" content="91cn爆料官方信息页，汇集爆料热线、投稿流程、深度追踪与真实案例解析，帮助用户了解91cn爆料的线索核实与后续跟进方式。">
+<meta name="keywords" content="91cn爆料,爆料热线,爆料投稿,线索核实,深度追踪">
+<link rel="canonical" href="https://www.91cnbaoliao.example/">
+<meta property="og:title" content="91cn爆料_爆料热线与深度追踪_91cn爆料观察">
+<meta property="og:description" content="了解91cn爆料的投稿流程、核实机制与深度追踪案例，获取清晰的线索提交指引。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91cn爆料",
+  "url": "https://www.91cnbaoliao.example/",
+  "inLanguage": "zh-CN",
+  "description": "91cn爆料信息发布平台，提供爆料热线、投稿流程与线索核实说明。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91cnbaoliao.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91cn爆料",
+  "description": "专注线索受理与事实核实的爆料信息平台。",
+  "url": "https://www.91cnbaoliao.example/",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "爆料热线",
+    "telephone": "+86-400-000-9191",
+    "availableLanguage": "Chinese"
+  }
+}
+</script>
+<style>
+:root{
+  --brand-900:#0e2a47;
+  --brand-700:#15518a;
+  --brand-500:#2274c9;
+  --brand-100:#e3f0fb;
+  --accent:#e8622c;
+  --accent-dark:#c74b1a;
+  --ink:#16212c;
+  --ink-soft:#42546a;
+  --line:#d5e0ea;
+  --bg:#f4f8fc;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(14,42,71,.09);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-700);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶部 info 条 */
+.topbar{background:var(--brand-900);color:#cfe2f5;font-size:.82rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;justify-content:space-between;padding-top:.5rem;padding-bottom:.5rem}
+.topbar strong{color:#fff;font-weight:600}
+
+/* 头部 */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-900);letter-spacing:.5px}
+.logo .mark{width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(135deg,var(--brand-500),var(--brand-900));color:#fff;display:grid;place-items:center;font-size:.85rem}
+.nav-toggle{display:none;background:var(--brand-100);border:1px solid var(--line);color:var(--brand-900);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{display:block;padding:.5rem .75rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem;font-weight:600}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-100);color:var(--brand-900);text-decoration:none}
+.main-nav a.active{background:var(--brand-700);color:#fff}
+
+/* Hero */
+.hero{background:linear-gradient(150deg,var(--brand-900) 0%,var(--brand-700) 55%,#1c63a8 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -30% auto;width:60vw;height:60vw;max-width:620px;max-height:620px;background:radial-gradient(circle,rgba(232,98,44,.35),transparent 62%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.6rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.85rem);line-height:1.3;margin:0 0 .9rem;font-weight:800}
+.hero h1 span{color:#ffc7a8}
+.hero p.lead{font-size:clamp(.95rem,1.6vw,1.1rem);color:#d8e8f8;margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(232,98,44,.35)}
+.btn-primary:hover{background:var(--accent-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:30rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.7rem .8rem}
+.hero-stats b{display:block;font-size:1.35rem;line-height:1.2}
+.hero-stats small{color:#c6dcf2;font-size:.78rem}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 20px 46px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2)}
+.hero-figure figcaption{background:rgba(14,42,71,.85);color:#cde0f2;font-size:.78rem;padding:.5rem .8rem}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:1.9rem}
+.section-head .kicker{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .6rem;color:var(--brand-900);line-height:1.35}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand-900)}
+.section-head p{color:var(--ink-soft);margin:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* 服务网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:0 3px 12px rgba(14,42,71,.05);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d3ea}
+.card .icon{width:2.6rem;height:2.6rem;border-radius:11px;background:var(--brand-100);color:var(--brand-700);display:grid;place-items:center;font-size:1.15rem;margin-bottom:.8rem;font-weight:800}
+.card p{margin:.35rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:all .18s ease}
+.chip:hover{border-color:var(--brand-500);color:var(--brand-700)}
+.chip.is-active{background:var(--brand-700);border-color:var(--brand-700);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{flex:1;min-width:9rem;padding:.5rem .85rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;font-family:inherit;color:var(--ink)}
+.search-box input:focus{outline:2px solid var(--brand-500);outline-offset:1px}
+.search-box button{padding:.5rem 1rem;border-radius:999px;border:none;background:var(--brand-700);color:#fff;font-weight:700;font-size:.88rem;cursor:pointer}
+.search-box button:hover{background:var(--brand-900)}
+.filter-note{font-size:.84rem;color:var(--ink-soft);margin:0 0 1rem}
+
+/* 案例 */
+.case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.case{display:flex;flex-direction:column;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);box-shadow:0 3px 12px rgba(14,42,71,.05);transition:transform .2s ease,box-shadow .2s ease}
+.case:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.case img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.case-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.case-meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.78rem;color:var(--ink-soft)}
+.badge{background:var(--brand-100);color:var(--brand-700);border-radius:6px;padding:.12rem .5rem;font-weight:700}
+.case p{margin:0;color:var(--ink-soft);font-size:.92rem;flex:1}
+.case-actions{display:flex;gap:.6rem;align-items:center;margin-top:.5rem;flex-wrap:wrap}
+.icon-btn{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;font-weight:600;transition:all .18s ease}
+.icon-btn:hover{border-color:var(--brand-500);color:var(--brand-700)}
+.icon-btn.is-liked{background:#fff0ea;border-color:var(--accent);color:var(--accent-dark)}
+.icon-btn.is-saved{background:#eaf6ef;border-color:#1f8a55;color:#146b41}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-.7rem;left:1rem;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--brand-700);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;box-shadow:0 4px 10px rgba(21,81,138,.3)}
+.step h3{margin-top:.9rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* 数据/信任区 */
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+.trust-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.trust-list li{background:#fff;border-left:4px solid var(--brand-500);border-radius:10px;padding:.85rem 1rem;box-shadow:0 3px 10px rgba(14,42,71,.05)}
+.trust-list strong{display:block;color:var(--brand-900);font-size:.98rem}
+.trust-list span{font-size:.9rem;color:var(--ink-soft)}
+.trust-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;transition:border-color .18s ease,box-shadow .18s ease}
+details[open]{border-color:#b9d3ea;box-shadow:0 6px 18px rgba(14,42,71,.08)}
+summary{cursor:pointer;font-weight:700;color:var(--brand-900);font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:1.2rem;font-weight:800;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:.65rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--brand-900),var(--brand-700));color:#fff;border-radius:20px;padding:2.2rem 1.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#cfe2f5;margin:0 0 1.1rem}
+.cta .actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.cta-box{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:1.1rem}
+.cta-box dl{margin:0;display:grid;gap:.6rem}
+.cta-box dt{font-size:.78rem;color:#b9d3ea}
+.cta-box dd{margin:0;font-weight:700;font-size:1.02rem}
+
+/* 页脚 */
+footer{background:#0b2038;color:#a9c1d8;padding:2.4rem 0 1.2rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+footer a{color:#a9c1d8}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:.9rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between}
+
+/* Toast & 返回顶部 */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:var(--brand-900);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .25s ease;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;background:var(--brand-700);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(21,81,138,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-900)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-figure{order:-1}
+  .trust{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(14,42,71,.1);display:none;padding:.5rem 1.1rem 1rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .6rem}
+  .grid-3{grid-template-columns:1fr}
+  .case-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  section{padding:2.4rem 0}
+}
+@media (max-width:560px){
+  .steps{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .topbar .wrap{font-size:.76rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>91cn爆料</strong>热线：400-000-9191（每日 8:30—22:00）</span>
+    <span>线索受理 · 事实核实 · 持续跟进</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top"><span class="mark">91</span>91cn爆料</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service" class="nav-link">受理范围</a></li>
+        <li><a href="#cases" class="nav-link">追踪案例</a></li>
+        <li><a href="#process" class="nav-link">投稿流程</a></li>
+        <li><a href="#verify" class="nav-link">核实原则</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#contact" class="nav-link">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>91cn爆料：让每一条线索都被认真对待</h1>
+      <p class="lead">91cn爆料是面向公众的线索受理与事实核实平台。我们接收消费维权、行业乱象、公共安全、交通出行等方向的线索，通过多轮交叉验证、留痕记录与后续追踪，把零散信息整理成可核查的事实。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#process">查看投稿流程</a>
+        <a class="btn btn-ghost" href="#cases">浏览追踪案例</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>18,600+</b><small>年内受理线索</small></div>
+        <div><b>92%</b><small>48小时首次反馈</small></div>
+        <div><b>4轮</b><small>平均核实轮次</small></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="91cn爆料编辑部成员在会议桌前核对线索材料" loading="eager">
+      <figcaption>91cn爆料编辑部日常线索会审场景</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="service">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Service</span>
+      <h2>91cn爆料受理哪些线索</h2>
+      <p>我们把线索分为四个主要方向，不同方向的材料要求与跟进节奏各不相同，提交前可对照说明准备材料。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="icon" aria-hidden="true">消</div>
+        <h3>消费维权类</h3>
+        <p>订单截图、聊天记录、付款凭证与商品实拍是关键。91cn爆料建议按时间顺序整理，标注金额与涉事主体，便于快速定位问题环节。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">业</div>
+        <h3>行业乱象类</h3>
+        <p>针对虚假宣传、违规收费、合同陷阱等现象，需说明发生时间、涉及范围与已尝试的沟通渠道，我们会补充公开信息做交叉比对。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">安</div>
+        <h3>公共安全类</h3>
+        <p>涉及消防通道堵塞、设施老化、施工隐患等情形，请尽量提供带时间信息的影像与具体位置，91cn爆料将优先进入加急核实队列。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">行</div>
+        <h3>交通出行类</h3>
+        <p>包括线路变更、票价争议、服务缺失等，可提交车次、站点与现场照片，注明是否已向运营方反映以及得到的答复。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">教</div>
+        <h3>教育培训类</h3>
+        <p>课程退费、师资信息不符、宣传承诺未兑现等情况，请保留报名页面、缴费记录与沟通留痕，避免提供无法溯源的转述内容。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">环</div>
+        <h3>环境与居住类</h3>
+        <p>噪音扰民、垃圾清运、公共绿化占用等线索，拍摄时建议同时记录时间与参照物，说明影响周期与已联系的管理单位。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Tracking Cases</span>
+      <h2>91cn爆料近期追踪案例</h2>
+      <p>以下案例展示线索从提交到跟进的完整过程，可按类别筛选或直接搜索关键词。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip is-active" data-filter="all">全部</button>
+      <button class="chip" data-filter="consume">消费维权</button>
+      <button class="chip" data-filter="traffic">交通出行</button>
+      <button class="chip" data-filter="safety">公共安全</button>
+      <button class="chip" data-filter="edu">教育培训</button>
+      <div class="search-box">
+        <label class="sr-only" for="caseSearch">搜索案例</label>
+        <input type="search" id="caseSearch" placeholder="输入关键词，如退费、票价、隐患">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+    </div>
+    <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前显示全部 4 条案例。</p>
+
+    <div class="case-grid" id="caseGrid">
+      <article class="case" data-cat="consume" data-keywords="退费 课程 承诺 消费 维权">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="消费维权线索中的合同与票据材料核对" loading="lazy">
+        <div class="case-body">
+          <div class="case-meta"><span class="badge">消费维权</span><span>2026-11-18</span><span>跟进中</span></div>
+          <h3>课程承诺未兑现，退费沟通卡在审批环节</h3>
+          <p>线索人提供了报名页面对比截图与缴费流水。经两轮核实，双方对服务期限的表述存在差异，91cn爆料整理时间线后推动运营方逐条答复。</p>
+          <div class="case-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有用 <span class="count">36</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="traffic" data-keywords="票价 线路 站点 交通 出行">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="交通出行线索中的站点线路信息核对" loading="lazy">
+        <div class="case-body">
+          <div class="case-meta"><span class="badge">交通出行</span><span>2026-10-29</span><span>已反馈</span></div>
+          <h3>临时线路调整未充分告知，乘客滞留站台</h3>
+          <p>多位乘客提交了同一时段的站台照片与广播记录。核实后确认告示发布滞后，91cn爆料将材料汇总后提交至相关运营单位，收到补发公告的答复。</p>
+          <div class="case-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有用 <span class="count">24</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="safety" data-keywords="消防 通道 隐患 安全 公共">
+        <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="公共安全线索中的通道与设施隐患现场记录" loading="lazy">
+        <div class="case-body">
+          <div class="case-meta"><span class="badge">公共安全</span><span>2026-10-06</span><span>已整改</span></div>
+          <h3>消防通道长期占用，投诉后未见清理</h3>
+          <p>线索附有连续三日的带时间戳照片。91cn爆料比对周边公开信息后确认占用属实，按加急流程转交，一周内收到通道恢复畅通的反馈。</p>
+          <div class="case-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有用 <span class="count">58</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-cat="edu" data-keywords="师资 宣传 退费 教育 培训">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="教育培训线索中的课程宣传页面比对" loading="lazy">
+        <div class="case-body">
+          <div class="case-meta"><span class="badge">教育培训</span><span>2026-09-22</span><span>核实中</span></div>
+          <h3>宣传师资与实际上课人不符，学员要求说明</h3>
+          <p>线索人提供了宣传页、课程表与授课记录。91cn爆料已完成基础材料整理，正在就课时安排与宣传口径做进一步交叉核实，结果将同步给线索人。</p>
+          <div class="case-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有用 <span class="count">41</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Process</span>
+      <h2>91cn爆料投稿四步流程</h2>
+      <p>从提交到反馈，每一步都会留下记录。线索人可通过热线或页面表单提交，无需公开个人身份。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>提交线索</h3>
+        <p>说明时间、地点、涉事主体与已掌握材料，尽量按事件顺序描述，避免情绪化表述影响核实效率。</p>
+      </div>
+      <div class="step">
+        <h3>初步核验</h3>
+        <p>核对材料完整性与可溯源性，确认是否存在重复线索，并判断是否属于受理范围与优先级别。</p>
+      </div>
+      <div class="step">
+        <h3>交叉比对</h3>
+        <p>结合公开信息、同期线索与相关方答复进行多轮比对，记录每一处矛盾点与待确认事项。</p>
+      </div>
+      <div class="step">
+        <h3>结果反馈</h3>
+        <p>将通过核实的部分整理成说明反馈线索人，未通过的项目同步告知原因，便于补充新证据后再次提交。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="verify">
+  <div class="wrap trust">
+    <div>
+      <div class="section-head">
+        <span class="kicker">Principles</span>
+        <h2>91cn爆料坚持的核实原则</h2>
+        <p>线索的价值在于可验证。我们不做未核实内容的传播，也拒绝以夸大方式呈现已知事实。</p>
+      </div>
+      <ul class="trust-list">
+        <li><strong>单一来源不单独采信</strong><span>重要结论至少需要两条独立证据支撑，影像、票据与第三方记录之间要能相互印证。</span></li>
+        <li><strong>保留原始材料</strong><span>对截图、录音、照片做完整留存，记录获取时间与渠道，防止二次编辑造成失真。</span></li>
+        <li><strong>保护线索人信息</strong><span>未经同意不公开可识别身份的细节，涉及工作单位与住址的信息默认做模糊处理。</span></li>
+        <li><strong>给相关方回应的机会</strong><span>在形成结论前联系涉事方核实，其答复与反驳意见会一并记录在案，避免片面叙述。</span></li>
+        <li><strong>结论随证据更新</strong><span>若后续出现新证据，已发布的判断会及时修订并标注修改时间，保持可追溯。</span></li>
+      </ul>
+    </div>
+    <figure class="trust-figure">
+      <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=70" width="800" height="560" alt="91cn爆料核实人员对照原始材料逐条比对证据" loading="lazy">
+      <figcaption style="font-size:.78rem;color:#42546a;padding:.6rem .8rem;background:#fff;border-top:1px solid #d5e0ea">逐条比对原始材料是91cn爆料的固定环节</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于91cn爆料的常见问题</h2>
+      <p>以下问题整理自线索人最常咨询的内容，点击可展开查看详细说明。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>提交线索需要实名吗？</summary>
+        <p>91cn爆料不强制实名，但至少需要一种可回访的联系方式用于核验与结果反馈。若涉及金额或身份争议，提供更多可溯源材料会显著提升核实效率。</p>
+      </details>
+      <details>
+        <summary>多久能得到第一次回复？</summary>
+        <p>工作时间内提交的线索通常在48小时内完成初筛并给出意向回复，公共安全等加急类别会更快。若材料不足，回复中会列出需要补充的具体项目。</p>
+      </details>
+      <details>
+        <summary>没有截图或照片可以提交吗？</summary>
+        <p>可以提交，但会进入低优先级队列。91cn爆料的核实依赖证据链，纯文字描述往往需要更多时间寻找旁证，建议尽可能附上时间、地点与可验证的凭据。</p>
+      </details>
+      <details>
+        <summary>提交后能否撤回线索？</summary>
+        <p>可以。在尚未进入核实流程前，通过原联系方式说明即可撤回。已进入核实流程的线索，我们会停止后续整理与反馈，并按要求删除可识别的个人细节。</p>
+      </details>
+      <details>
+        <summary>线索被判定为不成立怎么办？</summary>
+        <p>会告知不成立的具体原因，例如证据无法溯源、与现有公开信息矛盾或超出受理范围。补充新证据后可以重新提交，同一事件会关联历史记录一并评估。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>把你的线索交给91cn爆料</h2>
+        <p>热线、邮箱与在线表单三条通道均可提交。请先整理好时间线与关键材料，说明越清晰，核实路径越短。</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="tel:4000009191">拨打 400-000-9191</a>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+      <div class="cta-box">
+        <dl>
+          <div><dt>热线时间</dt><dd>每日 8:30 — 22:00</dd></div>
+          <div><dt>线索邮箱</dt><dd>tip@91cnbaoliao.example</dd></div>
+          <div><dt>加急通道</dt><dd>公共安全与人身风险线索</dd></div>
+          <div><dt>反馈时效</dt><dd>48 小时内首次回复</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>91cn爆料</h3>
+        <p style="font-size:.9rem;margin:0 0 .6rem">91cn爆料专注公众线索的受理、核实与跟进，以留痕记录和交叉验证为基本方法，帮助线索人把发现变成可核查的事实材料。</p>
+        <p style="font-size:.85rem;margin:0">页面内容用于说明受理范围与流程，具体结论以核实记录为准。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#service">受理范围</a></li>
+          <li><a href="#cases">追踪案例</a></li>
+          <li><a href="#process">投稿流程</a></li>
+          <li><a href="#verify">核实原则</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>热线：400-000-9191</li>
+          <li>邮箱：tip@91cnbaoliao.example</li>
+          <li>服务时间：8:30—22:00</li>
+          <li><a href="#contact">提交线索入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91cn爆料 · 线索受理与事实核实平台</span>
+      <span>更新日期：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cases = Array.prototype.slice.call(document.querySelectorAll('.case'));
+  var searchInput = document.getElementById('caseSearch');
+  var filterNote = document.getElementById('filterNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cases.forEach(function(c){
+      var catOk = (currentFilter === 'all') || (c.dataset.cat === currentFilter);
+      var text = (c.dataset.keywords + ' ' + c.textContent).toLowerCase();
+      var qOk = (!q) || text.indexOf(q) > -1;
+      var visible = catOk && qOk;
+      c.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var label = currentFilter === 'all' ? '全部' : ({consume:'消费维权',traffic:'交通出行',safety:'公共安全',edu:'教育培训'})[currentFilter];
+    filterNote.textContent = '当前筛选：' + label + (q ? ' · 关键词“' + searchInput.value.trim() + '”' : '') + '，共 ' + shown + ' 条案例。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('is-liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '案例已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航当前高亮
+  var navLinks = document.querySelectorAll('.nav-link');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
